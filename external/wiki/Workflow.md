@@ -24,7 +24,7 @@ These are the rules we try to follow when working on Cockpit.
   * [the top-level README.md](https://github.com/cockpit-project/cockpit/blob/main/README.md) about the most important user-facing information about Cockpit
   * [HACKING.md]({{ site.baseurl }}/external/source/HACKING.html) for development information
   * [test/README.md](https://github.com/cockpit-project/cockpit/blob/main/test/README.md) for how to set up and run the integration tests
-  * the [documentation tree](https://github.com/cockpit-project/cockpit/tree/main/doc), used for [the guide]({{ site.baseurl }}/guide/latest/)
+  * the [documentation tree](https://github.com/cockpit-project/cockpit/tree/main/doc), used for [the guide](https://docs.cockpit-project.org/cockpit-guide/latest/guide/index.html)
 
 * [Screenshots](#screenshot) and/or [videos](#video) should be included in every pull request that causes visual changes.
 
